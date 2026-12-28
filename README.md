@@ -1,18 +1,22 @@
-# BUTEX 3D Campus Explorer
+# BUTEX 3D — Interactive Campus Explorer
 
-An illustrative browser-based 3D campus prototype for Bangladesh University of Textiles.
+A browser-based conceptual 3D campus model for Bangladesh University of Textiles (BUTEX), hosted using GitHub Pages.
 
-## View
-Once GitHub Pages deployment completes: https://amirhasib26.github.io/3D-campus/
+## Features in v0.2
+- Three-dimensional campus scene with orbit, zoom and top-down camera controls
+- Searchable campus location directory
+- Selectable academic blocks, blue-glass main academic building, red-and-cream reference building, entrance pavilion, laboratory placeholder, library, auditorium, Teacher–Student Centre and student-hall placeholders
+- Campus courtyard, circular water feature, paths, perimeter roads, planting beds and trees
+- Building information panel and category labels
+- Illustrative route display
+- Day/night lighting
+- Responsive interface
 
-## Controls
-- Drag to orbit
-- Scroll to zoom
-- Click a building for its description
-- Reset view and day/night controls
+## Accuracy notice
+This version is a concept model, not a surveyed digital twin. Building positions, footprints, heights, official names, room locations and pedestrian routes are provisional unless independently verified. Do not use it for emergency navigation or as an authoritative campus map. Replace provisional data with verified campus GIS, measured drawings, ground photographs and approved institutional information.
 
-## Accuracy
-This is an early conceptual model. Building locations, dimensions, campus boundaries and architectural details must be validated against survey data, verified maps and photographs before it is represented as an accurate digital twin.
+## Run locally
+Open index.html in a modern browser with internet access. Three.js modules load from jsDelivr.
 
 ## Hosting
-Published with GitHub Pages via GitHub Actions. No Vercel deployment is used.
+GitHub Pages via GitHub Actions. No Vercel configuration or deployment is used.
