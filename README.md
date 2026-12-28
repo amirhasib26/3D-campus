@@ -1,24 +1,24 @@
 # BUTEX Campus Atlas — 3D Explorer
 
-A responsive, browser-based 3D campus prototype for Bangladesh University of Textiles (BUTEX).
+A 3D campus map prototype for Bangladesh University of Textiles (BUTEX).
 
-## Current model
-- Separate rectangular building blocks instead of irregular roof-polygon extrusions.
-- Each building is assembled from stacked floor-height block elements, with visible floor divisions.
-- Building blocks remain individually selectable and searchable.
-- Satellite imagery (Esri World Imagery) with OpenStreetMap raster fallback.
-- Approximate campus boundary, central open space, entrance marker and indicative walking line.
-- 3D and top-down view controls.
+## Building model
+Buildings are rendered as full-height solid architectural masses. Separate façade geometry adds glazed window bays on each side, repeating horizontal floor slabs, concrete piers, entrance-level plinths, roof parapets and rooftop service cores.
+
+## Map features
+- Satellite imagery (Esri World Imagery) and OpenStreetMap street-map view.
+- Individually selectable campus buildings.
+- 3D and top-down camera modes.
+- Campus boundary and indicative walking line.
+- Mobile-responsive building search and information panel.
 
 ## GitHub Pages
-The included workflow deploys the root directory on pushes to the main branch.
+Deployment is configured by the GitHub Actions workflow on pushes to the main branch.
 
-Expected URL: https://amirhasib26.github.io/3D-campus/
+https://amirhasib26.github.io/3D-campus/
 
-## Accuracy notes
-The model is aligned approximately to the supplied satellite screenshot, using an approximate anchor at 23.76031° N, 90.40067° E. Rectangular building footprints are a simplified block-model interpretation of the supplied imagery rather than surveyed outlines. Building heights and visible floor divisions are illustrative estimates. Names and functions remain provisional. The route is indicative and needs on-site validation. No interior layout is fabricated because approved floor plans were not supplied.
+## Model accuracy
+Campus placement and building footprints are approximate. Building heights, window patterns, façade materials and floor divisions are visual architectural estimates, not as-built drawings. Interiors and room layouts are not modelled without approved plans.
 
-A survey-grade digital twin would require the official cadastral boundary, measured building footprints and heights, verified pedestrian paths and approved architectural floor plans.
-
-## Credits
-Satellite basemap © Esri and imagery contributors. Street-map fallback © OpenStreetMap contributors. Campus reference photographs and screenshot supplied by the project owner. 3D geometry is an original approximation.
+## Map credits
+Satellite imagery © Esri and contributors. Street-map data © OpenStreetMap contributors.
