@@ -1,22 +1,23 @@
-# BUTEX 3D — Interactive Campus Explorer
+# BUTEX Campus Atlas — 3D Explorer
 
-A browser-based conceptual 3D campus model for Bangladesh University of Textiles (BUTEX), hosted using GitHub Pages.
+A responsive, browser-based 3D map prototype for Bangladesh University of Textiles (BUTEX).
 
-## Features in v0.2
-- Three-dimensional campus scene with orbit, zoom and top-down camera controls
-- Searchable campus location directory
-- Selectable academic blocks, blue-glass main academic building, red-and-cream reference building, entrance pavilion, laboratory placeholder, library, auditorium, Teacher–Student Centre and student-hall placeholders
-- Campus courtyard, circular water feature, paths, perimeter roads, planting beds and trees
-- Building information panel and category labels
-- Illustrative route display
-- Day/night lighting
-- Responsive interface
+## Features
+- Satellite imagery (Esri World Imagery) with OpenStreetMap raster fallback.
+- Reference-based approximate campus boundary and separately extruded building footprints.
+- 3D / top-down view controls, building selection, search, categories and an indicative walking line.
+- DCE laboratory directory: Synthesis, Analytical, Testing and Application.
+- Accuracy notices: room locations, floor plans, heights, boundary and route are not presented as survey-verified.
 
-## Accuracy notice
-This version is a concept model, not a surveyed digital twin. Building positions, footprints, heights, official names, room locations and pedestrian routes are provisional unless independently verified. Do not use it for emergency navigation or as an authoritative campus map. Replace provisional data with verified campus GIS, measured drawings, ground photographs and approved institutional information.
+## GitHub Pages
+Enable **Settings → Pages → Deploy from a branch → main → /(root)** if the workflow-based deployment is not enabled. The included workflow also deploys the root directory on pushes to main.
 
-## Run locally
-Open index.html in a modern browser with internet access. Three.js modules load from jsDelivr.
+Expected URL: https://amirhasib26.github.io/3D-campus/
 
-## Hosting
-GitHub Pages via GitHub Actions. No Vercel configuration or deployment is used.
+## Important accuracy notes
+This is a first-pass model aligned approximately to the supplied satellite screenshot, using an approximate anchor at 23.76031° N, 90.40067° E. The polygon outlines are manually traced from visible roof forms; heights and building labels are provisional. DCE laboratory categories are listed, but their precise room/building positions are not claimed. No floor plan was supplied, so interior floor exploration is not fabricated. The drawn walk line is indicative and needs on-site validation.
+
+For a survey-grade digital twin, add the official cadastral boundary, building footprint coordinates, verified pedestrian paths, approved floor plans and room schedules.
+
+## Credits
+Satellite basemap © Esri and imagery contributors. Street-map fallback © OpenStreetMap contributors. Campus reference photographs and screenshot supplied by the project owner. 3D geometry is an original approximation.
