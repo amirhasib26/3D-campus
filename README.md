@@ -1,9 +1,18 @@
-# BUTEX 3D — Campus Explorer
+# BUTEX 3D Campus Explorer
 
-Unofficial student digital campus prototype for Bangladesh University of Textiles. The initial geometry is schematic and requires geographic and architectural verification.
+An illustrative browser-based 3D campus prototype for Bangladesh University of Textiles.
 
 ## View
-This repository hosts the prototype. The live preview will be published through GitHub Pages once Pages is configured.
+Once GitHub Pages deployment completes: https://amirhasib26.github.io/3D-campus/
+
+## Controls
+- Drag to orbit
+- Scroll to zoom
+- Click a building for its description
+- Reset view and day/night controls
 
 ## Accuracy
-Building names, footprints, dimensions and routes are provisional except the user-confirmed Main Academic Building label and visible campus features. Do not treat this as an official BUTEX map or survey-grade digital twin.
+This is an early conceptual model. Building locations, dimensions, campus boundaries and architectural details must be validated against survey data, verified maps and photographs before it is represented as an accurate digital twin.
+
+## Hosting
+Published with GitHub Pages via GitHub Actions. No Vercel deployment is used.
